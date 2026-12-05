@@ -29,7 +29,7 @@ I never learned to knock on twice.
 
 If you ever wonder whether I stopped caring —
 I didn't. The words are still there,
-three small words, still warm, still waiting
+three small words, folded, unspoken
 in the space between Send and silence,
 underneath my thumb.
 `;
